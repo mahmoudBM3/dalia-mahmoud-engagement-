@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dalia &amp; Mahmoud — Engagement Celebration | August 14, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #FAF7F2;
+      --bg-blush: #F4ECE6;
+      --gold: #C5A059;
+      --gold-dark: #A6823E;
+      --gold-light: #E2CFA3;
+      --charcoal: #231F20;
+      --muted: #6E6560;
+      --white: #FFFFFF;
+      --shadow-soft: 0 18px 45px rgba(35, 31, 32, 0.06);
+      --radius-arch: 240px 240px 24px 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--charcoal);
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(197, 160, 89, 0.07) 0%, transparent 42%),
+        radial-gradient(circle at 88% 72%, rgba(244, 236, 230, 0.9) 0%, transparent 50%);
+    }
+
+    /* Floating Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1.5rem;
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+    }
+
+    .brand-monogram {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+    }
+
+    .topbar-actions {
+      display: flex;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: 1px solid var(--gold);
+      background: var(--white);
+      color: var(--charcoal);
+      text-decoration: none;
+    }
+
+    .btn-pill:hover {
+      background: var(--gold);
+      color: var(--white);
+      transform: translateY(-1px);
+    }
+
+    .btn-pill.primary {
+      background: var(--gold);
+      color: var(--white);
+    }
+
+    .btn-pill.primary:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 6rem;
+    }
+
+    /* Arch Invitation Card */
+    .arch-card {
+      position: relative;
+      background: linear-gradient(180deg, var(--white) 0%, var(--bg-blush) 100%);
+      border: 1.5px solid rgba(197, 160, 89, 0.45);
+      border-radius: var(--radius-arch);
+      padding: 4.5rem 2rem 3.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 2.5rem;
+      overflow: hidden;
+    }
+
+    .arch-card::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      border-radius: 228px 228px 16px 16px;
+      pointer-events: none;
+    }
+
+    .floral-svg {
+      width: 110px;
+      height: auto;
+      margin: 0 auto 1rem;
+      display: block;
+      color: var(--gold);
+    }
+
+    .bismillah {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      color: var(--gold-dark);
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .couple-names {
+      font-family: 'Pinyon Script', cursive;
+      font-size: clamp(3.3rem, 9vw, 5.2rem);
+      font-weight: 400;
+      color: var(--charcoal);
+      line-height: 1.12;
+      margin: 0.4rem 0 1.1rem;
+    }
+
+    .couple-names span.amp {
+      display: inline-block;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 0.55em;
+      color: var(--gold);
+      margin: 0 0.35rem;
+      vertical-align: middle;
+    }
+
+    .invite-subtext {
+      max-width: 500px;
+      margin: 0 auto 1.8rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.28rem;
+      color: var(--muted);
+    }
+
+    .divider-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      margin: 1.5rem auto;
+      color: var(--gold);
+    }
+
+    .divider-ornament span.line {
+      height: 1px;
+      width: 75px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .date-banner {
+      margin: 1.5rem 0;
+    }
+
+    .date-banner .day-date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.55rem, 4vw, 2.1rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+
+    .date-banner .time-venue {
+      font-size: 0.92rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-top: 0.35rem;
+      font-weight: 500;
+    }
+
+    /* Countdown Grid */
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(64px, 92px));
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .count-box {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(197, 160, 89, 0.32);
+      border-radius: 14px;
+      padding: 0.85rem 0.4rem;
+    }
+
+    .count-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      line-height: 1;
+    }
+
+    .count-label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-top: 0.35rem;
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--white);
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      border-radius: 22px;
+      padding: 2.2rem 1.75rem;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 2rem;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      text-align: center;
+      color: var(--charcoal);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    /* Location Box */
+    .venue-highlight {
+      background: var(--bg-blush);
+      border: 1px solid rgba(197, 160, 89, 0.3);
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .venue-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .venue-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin: 0.35rem 0 1.2rem;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    /* RSVP & Guestbook Form */
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media (max-width: 580px) {
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .arch-card {
+        padding: 3.8rem 1.25rem 2.8rem;
+      }
+    }
+
+    label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border-radius: 12px;
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      background: var(--bg-ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      color: var(--charcoal);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold-dark);
+      background: var(--white);
+    }
+
+    textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 0.95rem 1.5rem;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(166, 130, 62, 0.28);
+    }
+
+    /* Wishes Wall */
+    .wishes-list {
+      margin-top: 2rem;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .wish-item {
+      background: var(--bg-ivory);
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+    }
+
+    .wish-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.35rem;
+    }
+
+    .wish-author {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .wish-badge {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(197, 160, 89, 0.16);
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    .wish-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Floating Local Audio Player */
+    .music-pill {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid var(--gold);
+      border-radius: 999px;
+      padding: 0.55rem 1.1rem 0.55rem 0.65rem;
+      box-shadow: 0 12px 30px rgba(35, 31, 32, 0.14);
+      cursor: pointer;
+    }
+
+    .vinyl-disc {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--white) 16%, var(--gold) 18%, var(--charcoal) 48%, var(--gold-dark) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .vinyl-disc.spinning {
+      animation: spin 5s linear infinite;
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    .music-info {
+      text-align: left;
+    }
+
+    .music-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.2;
+    }
+
+    .music-status {
+      font-size: 0.68rem;
+      color: var(--gold-dark);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--charcoal);
+      color: var(--white);
+      padding: 0.75rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all 0.25s ease;
+      z-index: 80;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="brand-monogram">D &amp; M</div>
+    <div class="topbar-actions">
+      <a href="#location" class="btn-pill">Location</a>
+      <a href="#rsvp" class="btn-pill">Wishes</a>
+      <button type="button" class="btn-pill primary" id="shareBtn">Share Link</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Arch Hero Card -->
+    <section class="arch-card">
+      <svg class="floral-svg" viewBox="0 0 120 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M60 40C60 24 44 12 20 14C34 22 46 28 60 40Z" stroke="currentColor" stroke-width="1.4" />
+        <path d="M60 40C60 24 76 12 100 14C86 22 74 28 60 40Z" stroke="currentColor" stroke-width="1.4" />
+        <path d="M60 42V8" stroke="currentColor" stroke-width="1.4" />
+        <circle cx="60" cy="7" r="2.5" fill="currentColor" />
+        <circle cx="17" cy="14" r="2" fill="currentColor" />
+        <circle cx="103" cy="14" r="2" fill="currentColor" />
+      </svg>
+
+      <p class="bismillah">Together with their families</p>
+      <p class="eyebrow">You Are Cordially Invited To The Engagement Of</p>
+
+      <h1 class="couple-names">
+        Dalia <span class="amp">&amp;</span> Mahmoud
+      </h1>
+
+      <p class="invite-subtext">
+        Join us for an intimate evening of love, laughter, and celebration as we begin our forever together.
+      </p>
+
+      <div class="divider-ornament">
+        <span class="line"></span>
+        <span>&#10022;</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="date-banner">
+        <div class="day-date">Friday, August 14, 2026</div>
+        <div class="time-venue">7:00 PM &bull; Dalia's Home</div>
+      </div>
+
+      <!-- Countdown -->
+      <div class="countdown" id="countdown" aria-label="Countdown to engagement">
+        <div class="count-box">
+          <div class="count-num" id="cd-days">--</div>
+          <div class="count-label">Days</div>
+        </div>
+        <div class="count-box">
+          <div class="count-num" id="cd-hours">--</div>
+          <div class="count-label">Hours</div>
+        </div>
+        <div class="count-box">
+          <div class="count-num" id="cd-mins">--</div>
+          <div class="count-label">Mins</div>
+        </div>
+        <div class="count-box">
+          <div class="count-num" id="cd-secs">--</div>
+          <div class="count-label">Secs</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section-card" id="location">
+      <h2 class="section-title">Celebration Venue</h2>
+      <p class="section-subtitle">We look forward to welcoming you warmly</p>
+
+      <div class="venue-highlight">
+        <div class="venue-name">Dalia's Home</div>
+        <div class="venue-meta">Friday, August 14, 2026 at 7:00 PM</div>
+        <div class="action-row">
+          <a
+            href="https://maps.app.goo.gl/QC2bCu3bWoTaXDdz9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-pill primary"
+          >
+            Open in Google Maps
+          </a>
+          <button type="button" class="btn-pill" id="copyMapBtn">Copy Location Link</button>
+          <button type="button" class="btn-pill" id="calendarBtn">Add to Calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & Wishes Guestbook -->
+    <section class="section-card" id="rsvp">
+      <h2 class="section-title">RSVP &amp; Wishes</h2>
+      <p class="section-subtitle">Confirm your attendance and leave a note for Dalia &amp; Mahmoud</p>
+
+      <form class="form-grid" id="wishForm">
+        <div class="form-row-2">
+          <div>
+            <label for="guestName">Your Name</label>
+            <input type="text" id="guestName" placeholder="e.g. Sarah Ahmed" required />
+          </div>
+          <div>
+            <label for="attendance">Will You Attend?</label>
+            <select id="attendance">
+              <option value="Joyfully Attending">Joyfully Attending</option>
+              <option value="Attending with Family">Attending with Family</option>
+              <option value="Sending Warm Wishes">Sending Warm Wishes</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="guestMessage">Your Message to the Couple</label>
+          <textarea id="guestMessage" placeholder="Write your congratulations and prayers for Dalia &amp; Mahmoud..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send RSVP &amp; Wish</button>
+      </form>
+
+      <div class="wishes-list" id="wishesList"></div>
+    </section>
+  </main>
+
+  <!-- Local MP3 Audio Element (place your song.mp3 in the same folder) -->
+  <audio id="bgMusic" src="song.mp3" loop preload="auto"></audio>
+
+  <!-- Floating Music Controller -->
+  <button type="button" class="music-pill" id="musicToggle" aria-label="Toggle celebration music">
+    <div class="vinyl-disc" id="vinylDisc">&#9835;</div>
+    <div class="music-info">
+      <div class="music-title">Celebration Song</div>
+      <div class="music-status" id="musicStatus">Tap to play music</div>
+    </div>
+  </button>
+
+  <div class="toast" id="toast">Link copied to clipboard!</div>
+
+  <script>
+    const MAP_URL = "https://maps.app.goo.gl/QC2bCu3bWoTaXDdz9";
+    const EVENT_DATE = new Date("2026-08-14T19:00:00");
+
+    // Toast helper
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    // Countdown Timer
+    function updateCountdown() {
+      const now = new Date();
+      const diff = EVENT_DATE - now;
+      if (diff <= 0) {
+        document.getElementById("cd-days").textContent = "00";
+        document.getElementById("cd-hours").textContent = "00";
+        document.getElementById("cd-mins").textContent = "00";
+        document.getElementById("cd-secs").textContent = "00";
+        return;
+      }
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Local MP3 Music Player with Autoplay + First-Interaction Unlock
+    const audio = document.getElementById("bgMusic");
+    const musicToggle = document.getElementById("musicToggle");
+    const vinylDisc = document.getElementById("vinylDisc");
+    const musicStatus = document.getElementById("musicStatus");
+    let isPlaying = false;
+
+    function setPlayingUI(playing) {
+      isPlaying = playing;
+      if (playing) {
+        vinylDisc.classList.add("spinning");
+        musicStatus.textContent = "Playing • Tap to pause";
+      } else {
+        vinylDisc.classList.remove("spinning");
+        musicStatus.textContent = "Paused • Tap to play";
+      }
+    }
+
+    function tryPlayMusic() {
+      audio.play().then(() => {
+        setPlayingUI(true);
+      }).catch(() => {
+        setPlayingUI(false);
+        musicStatus.textContent = "Tap anywhere to play";
+      });
+    }
+
+    window.addEventListener("load", tryPlayMusic);
+
+    // Unlock audio on first touch or click anywhere on the page
+    function unlockAudio() {
+      if (!isPlaying) {
+        audio.play().then(() => {
+          setPlayingUI(true);
+        }).catch(() => {});
+      }
+      document.removeEventListener("click", unlockAudio);
+      document.removeEventListener("touchstart", unlockAudio);
+    }
+    document.addEventListener("click", unlockAudio);
+    document.addEventListener("touchstart", unlockAudio);
+
+    musicToggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (isPlaying) {
+        audio.pause();
+        setPlayingUI(false);
+      } else {
+        audio.play().then(() => setPlayingUI(true)).catch(() => {
+          showToast("Add song.mp3 to the folder to play music");
+        });
+      }
+    });
+
+    // Share & Copy Buttons
+    document.getElementById("shareBtn").addEventListener("click", async () => {
+      const shareData = {
+        title: "Dalia & Mahmoud Engagement",
+        text: "You're invited to Dalia & Mahmoud's Engagement on Friday, August 14, 2026 at Dalia's Home!",
+        url: window.location.href
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (_) {}
+      }
+      navigator.clipboard.writeText(window.location.href);
+      showToast("Invitation link copied!");
+    });
+
+    document.getElementById("copyMapBtn").addEventListener("click", () => {
+      navigator.clipboard.writeText(MAP_URL);
+      showToast("Google Maps link copied!");
+    });
+
+    // Download .ics Calendar Event
+    document.getElementById("calendarBtn").addEventListener("click", () => {
+      const icsContent = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Dalia & Mahmoud//Engagement//EN",
+        "BEGIN:VEVENT",
+        "DTSTART:20260814T160000Z",
+        "DTEND:20260814T200000Z",
+        "SUMMARY:Dalia & Mahmoud Engagement Celebration",
+        "DESCRIPTION:Engagement celebration of Dalia & Mahmoud at Dalia's Home. Location: " + MAP_URL,
+        "LOCATION:Dalia's Home (" + MAP_URL + ")",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Dalia-Mahmoud-Engagement.ics";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    // Guestbook & RSVP (Persisted in localStorage + Sample Wishes)
+    const STORAGE_KEY = "dm_engagement_wishes_v1";
+    const defaultWishes = [
+      {
+        name: "Nour & Karim",
+        status: "Joyfully Attending",
+        message: "Alf mabrouk Dalia & Mahmoud! Wishing you a lifetime filled with love, barakah, and endless happiness."
+      },
+      {
+        name: "Mona El-Sayed",
+        status: "Attending with Family",
+        message: "So thrilled for both of you! Counting down the days until August 14."
+      }
+    ];
+
+    function loadWishes() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        return Array.isArray(saved) && saved.length ? saved : defaultWishes;
+      } catch {
+        return defaultWishes;
+      }
+    }
+
+    function renderWishes() {
+      const list = document.getElementById("wishesList");
+      const wishes = loadWishes();
+      list.innerHTML = wishes.map(w => `
+        <article class="wish-item">
+          <div class="wish-header">
+            <span class="wish-author">${escapeHtml(w.name)}</span>
+            <span class="wish-badge">${escapeHtml(w.status)}</span>
+          </div>
+          <p class="wish-text">${escapeHtml(w.message)}</p>
+        </article>
+      `).join("");
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    document.getElementById("wishForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("guestName").value.trim();
+      const status = document.getElementById("attendance").value;
+      const message = document.getElementById("guestMessage").value.trim();
+      if (!name || !message) return;
+
+      const wishes = loadWishes();
+      wishes.unshift({ name, status, message });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(wishes));
+      renderWishes();
+      e.target.reset();
+      showToast("Thank you! Your wish has been added.");
+    });
+
+    renderWishes();
+  </script>
+</body>
+</html>
